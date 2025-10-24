@@ -1,0 +1,409 @@
+{
+  "categories": [
+    {
+      "id": "primary",
+      "name": "Primary Processing"
+    },
+    {
+      "id": "cigarette",
+      "name": "Cigarette & Secondary"
+    },
+    {
+      "id": "molasses_vape",
+      "name": "Molasses & Vape"
+    },
+    {
+      "id": "ntm_spares",
+      "name": "Non\u2011Tobacco Materials & Spares"
+    },
+    {
+      "id": "utilities",
+      "name": "Utilities & Factory Systems"
+    },
+    {
+      "id": "lab_qc",
+      "name": "Laboratory & Quality Control"
+    }
+  ],
+  "items": [
+    {
+      "id": "glt-line",
+      "cat": "primary",
+      "title": "GLT Line (Green Leaf Threshing)",
+      "throughput": "4\u201310 TPH",
+      "highlights": [
+        "Lamina/stem separation",
+        "Inline moisture control",
+        "Dust extraction"
+      ],
+      "famous": [
+        "Standard GLT spec"
+      ],
+      "specs": "Incl. conditioners, thresher, sifter, conveyors, cyclones."
+    },
+    {
+      "id": "primary-cutter",
+      "cat": "primary",
+      "title": "Primary Tobacco Cutter",
+      "throughput": "Up to 1,200 kg/h",
+      "highlights": [
+        "Adjustable cut width",
+        "Low fines"
+      ],
+      "famous": [
+        "MK-series compatible"
+      ],
+      "specs": "Knife carousel with precision depth control."
+    },
+    {
+      "id": "primary-dryer",
+      "cat": "primary",
+      "title": "Primary Dryer / Re-dryer",
+      "throughput": "1\u20135 TPH",
+      "highlights": [
+        "PID temperature control",
+        "Energy efficient"
+      ],
+      "famous": [
+        "Hot air & steam options"
+      ],
+      "specs": "Single or multi-pass with moisture feedback."
+    },
+    {
+      "id": "conditioner",
+      "cat": "primary",
+      "title": "Conditioning Cylinder",
+      "throughput": "Up to 2 TPH",
+      "highlights": [
+        "Humidification",
+        "Gentle treatment"
+      ],
+      "famous": [
+        "Steam spray system"
+      ],
+      "specs": "Stainless drum with atomizing nozzles."
+    },
+    {
+      "id": "expansion",
+      "cat": "primary",
+      "title": "Tobacco Expansion System (ECS)",
+      "throughput": "800\u20131500 kg/h",
+      "highlights": [
+        "Increased filling power",
+        "Reduced blend cost"
+      ],
+      "famous": [
+        "CO2 or freon-based"
+      ],
+      "specs": "Injector, heater, expansion tower, recovery."
+    },
+    {
+      "id": "blender",
+      "cat": "primary",
+      "title": "Inline Blender / Batch Blender",
+      "throughput": "500\u20132000 kg/h",
+      "highlights": [
+        "Accurate dosing",
+        "Recipe control"
+      ],
+      "famous": [
+        "Multi-hopper system"
+      ],
+      "specs": "Load cells, PLC recipes, gentle paddles."
+    },
+    {
+      "id": "maker-highspeed",
+      "cat": "cigarette",
+      "title": "High\u2011Speed Cigarette Maker",
+      "throughput": "8,000\u201310,000 CPM",
+      "highlights": [
+        "Stable rod weight",
+        "Quick changeover"
+      ],
+      "famous": [
+        "MK8 / MK9 / PROTOS class"
+      ],
+      "specs": "Garniture, suction drum, rod formation, cutoff."
+    },
+    {
+      "id": "filter-rod-maker",
+      "cat": "cigarette",
+      "title": "Filter\u2011Rod Maker",
+      "throughput": "4,000\u20136,000 CPM",
+      "highlights": [
+        "Tow opening & bonding",
+        "Tow-to-rod quality"
+      ],
+      "famous": [
+        "KDF class"
+      ],
+      "specs": "Tow opener, plasticizer, garniture, rod cut."
+    },
+    {
+      "id": "hsl-packer",
+      "cat": "cigarette",
+      "title": "Hinge\u2011Lid Packer",
+      "throughput": "300\u2013500 PPM",
+      "highlights": [
+        "Tidy blanks handling",
+        "Carton options"
+      ],
+      "famous": [
+        "GD / Focke class"
+      ],
+      "specs": "Blank magazine, forming, filling, closing."
+    },
+    {
+      "id": "overwrapper",
+      "cat": "cigarette",
+      "title": "Cellophane/Overwrapper",
+      "throughput": "300\u2013500 PPM",
+      "highlights": [
+        "Tear\u2011tape applicator",
+        "Tight wrap"
+      ],
+      "famous": [
+        "GDX class"
+      ],
+      "specs": "OPP film handling, heat seal, tear tape."
+    },
+    {
+      "id": "bundle-wrapper",
+      "cat": "cigarette",
+      "title": "Bundle Wrapper & Case Packer",
+      "throughput": "20\u201330 CPM",
+      "highlights": [
+        "Transit\u2011ready packs",
+        "Tamper evidence"
+      ],
+      "famous": [
+        "End-load/Top-load"
+      ],
+      "specs": "Film wrap or carton; palletizing-ready."
+    },
+    {
+      "id": "quality-station",
+      "cat": "cigarette",
+      "title": "Inline Quality Station",
+      "throughput": "Real-time",
+      "highlights": [
+        "Weight control",
+        "Ventilation test"
+      ],
+      "famous": [
+        "Draw/CO, ventilation"
+      ],
+      "specs": "Rod weight, circumference, pressure drop."
+    },
+    {
+      "id": "molasses-mixer",
+      "cat": "molasses_vape",
+      "title": "Molasses Jacketed Mixer (Food\u2011grade)",
+      "throughput": "300\u20131000 L/batch",
+      "highlights": [
+        "Steam/elec heating",
+        "Sanitary design"
+      ],
+      "famous": [
+        "SUS304/316"
+      ],
+      "specs": "Agitator, CIP ports, jacketed tank."
+    },
+    {
+      "id": "vape-bottle-monoblock",
+      "cat": "molasses_vape",
+      "title": "E\u2011Liquid Monoblock (Rinse/Fill/Cap)",
+      "throughput": "60\u2013120 BPM",
+      "highlights": [
+        "Servo filling",
+        "No\u2011drip nozzles"
+      ],
+      "famous": [
+        "10\u2013120 ml range"
+      ],
+      "specs": "Starwheel indexing; SS contact parts."
+    },
+    {
+      "id": "pod-filling",
+      "cat": "molasses_vape",
+      "title": "Pod/Cart Filling & Sealing Line",
+      "throughput": "6,000\u201312,000 pods/h",
+      "highlights": [
+        "Nitrogen purge",
+        "Ultrasonic seal"
+      ],
+      "famous": [
+        "Multi\u2011lane"
+      ],
+      "specs": "Reservoir, precision pumps, heat/ultrasonic."
+    },
+    {
+      "id": "coil-winder",
+      "cat": "molasses_vape",
+      "title": "Coil Winder & Assembly Jig",
+      "throughput": "High",
+      "highlights": [
+        "Repeatable turns",
+        "Stable resistance"
+      ],
+      "famous": [
+        "Kanthal/Ni/SS"
+      ],
+      "specs": "Programmable winding patterns."
+    },
+    {
+      "id": "acetate-tow",
+      "cat": "ntm_spares",
+      "title": "Acetate Tow & Filters",
+      "throughput": "\u2014",
+      "highlights": [
+        "Single/dual filters",
+        "Flavor capsules"
+      ],
+      "famous": [
+        "Various deniers"
+      ],
+      "specs": "Tow bobbins, plugs, capsules."
+    },
+    {
+      "id": "papers",
+      "cat": "ntm_spares",
+      "title": "Tipping, Plug\u2011wrap & Cigarette Paper",
+      "throughput": "\u2014",
+      "highlights": [
+        "Permeability options",
+        "Custom print"
+      ],
+      "famous": [
+        "Low sidestream"
+      ],
+      "specs": "Printable tipping, plug\u2011wrap, base paper."
+    },
+    {
+      "id": "foils-films",
+      "cat": "ntm_spares",
+      "title": "Foils, BOPP Films & Tear Tapes",
+      "throughput": "\u2014",
+      "highlights": [
+        "Tear\u2011tape colors",
+        "Anti\u2011counterfeit"
+      ],
+      "famous": [
+        "Holographic"
+      ],
+      "specs": "Carton & pack films, tapes."
+    },
+    {
+      "id": "garniture-belts",
+      "cat": "ntm_spares",
+      "title": "Garniture Belts, Knives & Suction Drums",
+      "throughput": "\u2014",
+      "highlights": [
+        "High wear life",
+        "OEM compatible"
+      ],
+      "famous": [
+        "Various sizes"
+      ],
+      "specs": "Belts, circular knives, drums."
+    },
+    {
+      "id": "air-compressors",
+      "cat": "utilities",
+      "title": "Compressed Air Systems",
+      "throughput": "5\u201375 kW",
+      "highlights": [
+        "Dryers & filters",
+        "Energy audit"
+      ],
+      "famous": [
+        "Screw/scroll"
+      ],
+      "specs": "Compressors, dryers, receivers, filters."
+    },
+    {
+      "id": "chillers",
+      "cat": "utilities",
+      "title": "Chilled Water Plants",
+      "throughput": "30\u2013500 RT",
+      "highlights": [
+        "Process cooling",
+        "Redundant pumps"
+      ],
+      "famous": [
+        "Air/water cooled"
+      ],
+      "specs": "Chillers, pumps, PHE, piping."
+    },
+    {
+      "id": "boilers",
+      "cat": "utilities",
+      "title": "Steam Boilers",
+      "throughput": "0.5\u201310 TPH",
+      "highlights": [
+        "High efficiency",
+        "Safety valves"
+      ],
+      "famous": [
+        "Diesel/gas/biomass"
+      ],
+      "specs": "Package boilers, softeners, deaerators."
+    },
+    {
+      "id": "dust-extraction",
+      "cat": "utilities",
+      "title": "Dust Extraction & Filtration",
+      "throughput": "Custom",
+      "highlights": [
+        "ATEX options",
+        "HEPA final stage"
+      ],
+      "famous": [
+        "Cyclones, bag filters"
+      ],
+      "specs": "Ducting, hoods, cyclones, filters."
+    },
+    {
+      "id": "moisture-analyzer",
+      "cat": "lab_qc",
+      "title": "Moisture Analyzer",
+      "throughput": "Rapid",
+      "highlights": [
+        "Halogen heating",
+        "Accurate \u00b10.1%"
+      ],
+      "famous": [
+        "50\u2013200\u00b0C"
+      ],
+      "specs": "Halogen moisture analyzers, balances."
+    },
+    {
+      "id": "draw-resistance",
+      "cat": "lab_qc",
+      "title": "Draw Resistance & Ventilation Tester",
+      "throughput": "Bench",
+      "highlights": [
+        "ISO methods",
+        "Stable measurements"
+      ],
+      "famous": [
+        "10\u20131000 Pa"
+      ],
+      "specs": "Pressure drop, CO/CO\u2082 optional."
+    },
+    {
+      "id": "co-analyzer",
+      "cat": "lab_qc",
+      "title": "CO/CO\u2082 Analyzer",
+      "throughput": "Lab",
+      "highlights": [
+        "Calibration gases",
+        "Data export"
+      ],
+      "famous": [
+        "NDIR"
+      ],
+      "specs": "NDIR bench with sampling train."
+    }
+  ]
+}
